@@ -1,0 +1,394 @@
+{
+  "_info": {
+    "source": "Notion: BJJ - Registro de Técnicas",
+    "exported": "2026-12-12",
+    "note": "Campos de Notion: name, level, tipo, gi, notion_url, key. Campos del grafo (from, success, fail) los define el simulador."
+  },
+  "techniques": [
+    {
+      "id": "sumi_gaeshi",
+      "name": "[Sumi Gaeshi] Llamada con cierre de guardia",
+      "level": "La uso en sparring",
+      "tipo": ["Derribo"],
+      "gi": ["Gi"],
+      "from": ["de_pie"],
+      "success": {"to": "mi_guardia_cerrada", "score": null},
+      "fail": {"to": "de_pie", "rival_advantage": true},
+      "key": "Solapa del mismo lado y agarre en el tríceps; pie en la cadera del lado del tríceps, te tirás al costado y levantás la cadera para cerrar la guardia."
+    },
+    {
+      "id": "llamada_derribo",
+      "name": "Llamada con derribo",
+      "level": "Recién vista",
+      "tipo": ["Derribo"],
+      "gi": ["Gi"],
+      "from": ["de_pie"],
+      "success": {"to": "su_guardia_abierta", "score": "derribo"},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "El pie va un poco arriba de su rodilla, no en la cadera; el otro pie por dentro de su pierna, y la tijera de manos (subir tríceps, bajar solapa) con la rotación de cadera."
+    },
+    {
+      "id": "buscar_pierna",
+      "name": "[Derribo] Buscar pierna",
+      "level": "Recién vista",
+      "tipo": ["Derribo"],
+      "gi": ["Gi"],
+      "from": ["de_pie"],
+      "success": {"to": "mi_100kg", "score": "derribo"},
+      "fail": {"to": "mi_guardia_abierta", "rival_score": "derribo"},
+      "key": "Su pierna queda entre las tuyas, con los pies hacia adentro, y la mano que la sujeta asegura la toma desde la solapa."
+    },
+    {
+      "id": "o_soto_gari",
+      "name": "[Derribo][O soto gari] Revolear",
+      "level": "La entiendo",
+      "tipo": ["Derribo"],
+      "gi": ["Gi"],
+      "from": ["de_pie"],
+      "success": {"to": "mi_100kg", "score": "derribo"},
+      "fail": {"to": "mi_guardia_abierta", "rival_score": "derribo"},
+      "key": "Primero lo llevás hacia atrás y lo traés hacia vos con la solapa; recién ahí la pierna va al costado y revolea como un péndulo."
+    },
+    {
+      "id": "torcer_brazo",
+      "name": "[Derribo] Torcer brazo",
+      "level": "La entiendo",
+      "tipo": ["Derribo"],
+      "gi": ["Gi"],
+      "from": ["de_pie"],
+      "success": {"to": "mi_100kg", "score": "derribo"},
+      "fail": {"to": "mi_guardia_abierta", "rival_score": "derribo"},
+      "key": "Solapa y manga del mismo lado; estirás su brazo hacia tu pecho y hacia abajo, y al acostarte lo obligás a dar la vuelta carnero."
+    },
+    {
+      "id": "knee_pick",
+      "name": "[Derribo][Knee pick (kuchiki taoshi)] Mano en solapa",
+      "level": "La entiendo",
+      "tipo": ["Derribo"],
+      "gi": ["Gi"],
+      "from": ["de_pie"],
+      "success": {"to": "mi_100kg", "score": "derribo"},
+      "fail": {"to": "mi_guardia_abierta", "rival_score": "derribo"},
+      "key": "Te arrodillás al costado trayendo la solapa hacia el piso; levantás la pierna mientras seguís bajando la solapa."
+    },
+    {
+      "id": "armbar_gc",
+      "name": "Armbar desde guardia cerrada",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Sumisión"],
+      "gi": ["Ambos"],
+      "from": ["mi_guardia_cerrada"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Controlá muñeca y codo y pegá la rodilla a su pecho antes de extender; la cadera cerca para que no saque el brazo."
+    },
+    {
+      "id": "kimura_gc",
+      "name": "Kimura desde guardia cerrada",
+      "level": "La entiendo",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_guardia_cerrada"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Lo traés hacia vos, agarre de figura cuatro y presión con tu codo para bajarle la espalda mientras subís su muñeca hacia el hombro."
+    },
+    {
+      "id": "armlock_axila_gc",
+      "name": "Guardia cerrada con arm lock",
+      "level": "La entiendo",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_guardia_cerrada"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Tu mano termina en su axila; te alejás desde el lado del brazo agarrado y su codo tiene que quedar sobre tu cuerpo para hacer presión."
+    },
+    {
+      "id": "triangulo_armlock",
+      "name": "Guardia cerrada con triángulo y arm lock",
+      "level": "La entiendo",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_guardia_cerrada"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "El codo controlado queda en tu ombligo todo el tiempo; con la mano libre traés su hombro contrario antes de pasar la pierna al cuello."
+    },
+    {
+      "id": "triangulo",
+      "name": "Triángulo",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Control/Transición", "Sumisión"],
+      "gi": ["Gi", "No-Gi"],
+      "from": ["mi_guardia_cerrada"],
+      "success": {"to": "mi_triangulo", "score": null, "advantage": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Control de ambas mangas, cadera arriba, un brazo adentro y otro afuera; después pie en su cadera y salís en ángulo antes de volver a cerrar."
+    },
+    {
+      "id": "triangulo_finalizar",
+      "name": "Triángulo (finalizar)",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi", "No-Gi"],
+      "from": ["mi_triangulo"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "El ángulo es todo: si no sacaste la cadera al costado, el triángulo no aprieta."
+    },
+    {
+      "id": "despues_triangulo_1",
+      "name": "Después del triángulo 1",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Control/Transición", "Sumisión"],
+      "gi": ["Gi", "No-Gi"],
+      "from": ["mi_triangulo"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Esta página está vacía en tu Notion: anotá los detalles para que el simulador te pueda enseñar algo acá."
+    },
+    {
+      "id": "despues_triangulo_2",
+      "name": "Después del triángulo 2",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Control/Transición", "Sumisión"],
+      "gi": ["Gi", "No-Gi"],
+      "from": ["mi_triangulo"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Llevás el brazo de adentro al lado contrario con el pulgar arriba y presionás codo y muñeca; si no sale, lo rodeás con tu codo en su codo."
+    },
+    {
+      "id": "gc_derribo",
+      "name": "Guardia cerrada con derribo",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Raspada (Sweep)"],
+      "gi": ["Gi"],
+      "from": ["mi_guardia_cerrada"],
+      "success": {"to": "su_guardia_abierta", "score": "raspada"},
+      "fail": {"to": "mi_guardia_abierta"},
+      "context": {"rival_erguido": 10},
+      "key": "Funciona cuando él está erguido: bajás cadera, rodillas juntas para empujar y agarrás sus tobillos."
+    },
+    {
+      "id": "inversion_tijera",
+      "name": "Inversión con tijera",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Raspada (Sweep)"],
+      "gi": ["Gi"],
+      "from": ["mi_guardia_cerrada", "mi_guardia_abierta"],
+      "success": {"to": "mi_montada", "score": "raspada"},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Grip de muñeca y solapa, cadera de costado, una rodilla en su panza y la otra pierna en el tatami; lo llevás con los grips hacia la pierna de abajo."
+    },
+    {
+      "id": "inversion_patada",
+      "name": "Inversión con patada",
+      "level": "La entiendo",
+      "tipo": ["Raspada (Sweep)"],
+      "gi": ["Gi"],
+      "from": ["mi_guardia_cerrada", "mi_guardia_abierta"],
+      "success": {"to": "mi_montada", "score": "raspada"},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Igual que la tijera, pero el pie va a su rodilla: hacé bastante espacio para meter la pierna y estirá fuerte."
+    },
+    {
+      "id": "toreando",
+      "name": "[Drill toreando] Moverse a los lados",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Pase de guardia"],
+      "gi": ["Gi", "No-Gi"],
+      "from": ["su_guardia_abierta"],
+      "success": {"to": "mi_100kg", "score": "pase"},
+      "fail": {"to": "su_guardia_cerrada"},
+      "modifier": -10,
+      "key": "Controlás sus rodillas por dentro y te balanceás a los costados hasta llevar una rodilla al suelo. Solo, es el comienzo del pase."
+    },
+    {
+      "id": "toreando_pecho",
+      "name": "[Drill toreando] Moverse a los lados y entrar hacia el pecho",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Pase de guardia"],
+      "gi": ["Gi", "No-Gi"],
+      "from": ["su_guardia_abierta"],
+      "success": {"to": "mi_100kg", "score": "pase"},
+      "fail": {"to": "su_guardia_cerrada"},
+      "key": "Rodilla al suelo, cabeza a su pecho y abrir cadera; mantené el gancho en el pie de abajo hasta salir a 100 kg."
+    },
+    {
+      "id": "americana_100kg",
+      "name": "Americana desde 100 kg",
+      "level": "La entiendo",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_100kg", "mi_montada"],
+      "success": {"submission": true},
+      "fail": {"to": "su_guardia_abierta"},
+      "key": "La muñeca queda en el suelo cerca de su hombro; figura cuatro y subís tu codo para llevar su brazo hacia su torso."
+    },
+    {
+      "id": "americana_invertida_100kg",
+      "name": "Americana invertida desde 100 kg",
+      "level": "La entiendo",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_100kg"],
+      "success": {"submission": true},
+      "fail": {"to": "su_guardia_abierta"},
+      "key": "Si no se rinde, pasás la pierna por encima de su cara y levantás el codo que está debajo de su brazo."
+    },
+    {
+      "id": "brazo_estirado_100kg",
+      "name": "Brazo estirado desde 100 kg",
+      "level": "La entiendo",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_100kg"],
+      "success": {"submission": true},
+      "fail": {"to": "su_guardia_abierta"},
+      "context": {"rival_empuja": 10},
+      "key": "Necesitás que estire el brazo: dominá la muñeca, brazo por debajo del codo y la muñeca siempre en el suelo."
+    },
+    {
+      "id": "escape_frame_shrimp",
+      "name": "Escape básico de side control (frame + shrimp)",
+      "level": "La entiendo",
+      "tipo": ["Escape"],
+      "gi": ["No-Gi"],
+      "from": ["su_100kg"],
+      "success": {"to": "mi_guardia_cerrada", "score": null},
+      "fail": {"to": "su_montada", "rival_score": "montada"},
+      "key": "Frames en cadera y cuello para crear espacio, y que no te controle el brazo cercano."
+    },
+    {
+      "id": "salida_100kg",
+      "name": "Salida de 100 kg (recuperar guardia)",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Escape"],
+      "gi": ["Gi"],
+      "from": ["su_100kg"],
+      "success": {"to": "mi_guardia_abierta", "score": null},
+      "fail": {"to": "su_100kg", "rival_advantage": true},
+      "key": "Antebrazos en cintura y cuello, puente, sacar cadera, meter cadera y meter una pierna. El orden importa."
+    },
+    {
+      "id": "salida_100kg_pendulo",
+      "name": "Salida de 100 kg con péndulo",
+      "level": "Recién vista",
+      "tipo": ["Escape"],
+      "gi": ["Gi"],
+      "from": ["su_100kg"],
+      "success": {"to": "su_tortuga", "score": null, "advantage": true},
+      "fail": {"to": "su_montada", "rival_score": "montada"},
+      "key": "El brazo de la cadera pasa por debajo de su panza; pendulás y salís del lado contrario. Él queda hecho bolita y tenés que agarrarlo."
+    },
+    {
+      "id": "control_espalda",
+      "name": "Control de espalda (desde 4 puntos)",
+      "level": "Recién vista",
+      "level_assumed": true,
+      "tipo": ["Control/Transición"],
+      "gi": [],
+      "from": ["su_tortuga"],
+      "success": {"to": "mi_espalda", "score": "espalda"},
+      "fail": {"to": "su_guardia_abierta"},
+      "key": "Si hay espacio entre su codo y su rodilla, metés la pierna ahí y vas a la espalda con toma de cuello."
+    },
+    {
+      "id": "corbata",
+      "name": "Corbata",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_espalda"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Abrís la solapa y la tomás lo más adentro posible; te tirás al costado y la mano del cuello va hacia la garganta mientras la otra estira hacia abajo."
+    },
+    {
+      "id": "arco_flecha",
+      "name": "Arco y flecha",
+      "level": "La practiqué (drilling)",
+      "tipo": ["Sumisión"],
+      "gi": ["Gi"],
+      "from": ["mi_espalda"],
+      "success": {"submission": true},
+      "fail": {"to": "mi_guardia_abierta"},
+      "key": "Codo a la altura de su garganta y agarre del pantalón; pendulás hasta que una pierna quede por encima de su cabeza y abrís el cuerpo."
+    },
+    {
+      "id": "defender_espalda",
+      "name": "Defender control de espalda",
+      "level": "Recién vista",
+      "level_assumed": true,
+      "tipo": ["Escape"],
+      "gi": ["Gi"],
+      "from": ["su_espalda"],
+      "success": {"to": "mi_100kg", "score": null},
+      "fail": {"rival_submission": true},
+      "key": "Dos manos al brazo que pasa por tu hombro, bajá la cadera hasta que tu cuello quede a la altura de su brazo y rotá para salir de los ganchos."
+    },
+    {
+      "id": "contrarrestar_triangulo",
+      "name": "Contrarrestar triángulo / armlock / armbar",
+      "level": "Recién vista",
+      "tipo": ["Escape"],
+      "gi": ["Gi"],
+      "from": ["su_triangulo"],
+      "success": {"to": "mi_100kg", "score": null},
+      "fail": {"rival_submission": true},
+      "key": "Tomás tu brazo atrapado con el otro brazo, te ponés por encima y presionás hasta sacarlo; después lo das vuelta y seguís a 100 kg."
+    }
+  ],
+  "generic_moves": [
+    {
+      "id": "g_recomponer_guardia",
+      "name": "Recomponer la guardia cerrada",
+      "from": ["mi_guardia_abierta"],
+      "success": {"to": "mi_guardia_cerrada", "score": null},
+      "fail": {"to": "su_100kg", "rival_score": "pase"},
+      "suggest": "Retención y recomposición de guardia"
+    },
+    {
+      "id": "g_abrir_guardia",
+      "name": "Abrir su guardia cerrada",
+      "from": ["su_guardia_cerrada"],
+      "success": {"to": "su_guardia_abierta", "score": null},
+      "fail": {"to": "su_triangulo", "rival_advantage": true},
+      "suggest": "Abrir la guardia cerrada (postura y apertura)"
+    },
+    {
+      "id": "g_montar_desde_100kg",
+      "name": "Pasar de 100 kg a la montada",
+      "from": ["mi_100kg"],
+      "success": {"to": "mi_montada", "score": "montada"},
+      "fail": {"to": "su_guardia_abierta"},
+      "suggest": "Transición de 100 kg a montada"
+    },
+    {
+      "id": "g_tomar_espalda_montada",
+      "name": "Tomar la espalda desde la montada",
+      "from": ["mi_montada"],
+      "success": {"to": "mi_espalda", "score": "espalda"},
+      "fail": {"to": "su_guardia_cerrada"},
+      "suggest": "Toma de espalda desde montada"
+    },
+    {
+      "id": "g_upa",
+      "name": "Escapar de la montada (upa)",
+      "from": ["su_montada"],
+      "success": {"to": "su_guardia_cerrada", "score": null},
+      "fail": {"to": "su_espalda", "rival_score": "espalda"},
+      "suggest": "Escape de montada (upa / codo-rodilla)"
+    },
+    {
+      "id": "g_presionar_tortuga",
+      "name": "Mantener presión sobre la tortuga",
+      "from": ["su_tortuga"],
+      "success": {"to": "mi_100kg", "score": null},
+      "fail": {"to": "su_guardia_abierta"},
+      "suggest": "Ataques sobre la tortuga"
+    }
+  ]
+}
