@@ -4,3 +4,11 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# Links privados a Notion (no van al repo público)
+data/notion_links.json
+
+# Web
+web/node_modules/
+web/dist/
+web/public/py/

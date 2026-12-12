@@ -2,7 +2,7 @@
   "_info": {
     "source": "Notion: BJJ - Registro de Técnicas",
     "exported": "2026-12-12",
-    "note": "Campos de Notion: name, level, tipo, gi, notion_url, key. Campos del grafo (from, success, fail) los define el simulador."
+    "note": "Campos de Notion: name, level, tipo, gi, key. Campos del grafo (from, success, fail) los define el simulador. Los links a las páginas de Notion no van en el repo: quedan en data/notion_links.json, fuera de git."
   },
   "techniques": [
     {

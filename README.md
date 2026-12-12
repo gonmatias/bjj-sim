@@ -8,7 +8,27 @@ de 1 a 100 y la chance de que salga depende de cuánto la domino. Si sale, avanz
 o sumo puntos; si no, el rival saca provecho. Al final hay un resumen y sugerencias para
 actualizar mi registro en Notion.
 
-## Cómo jugar
+## Jugar en la web (v0.2)
+
+La web corre **el mismo motor de Python** dentro del navegador con [Pyodide](https://pyodide.org),
+como un sitio estático, sin servidor. Tiene tres pantallas:
+
+- **Inicio:** elegís el estilo del rival y cuántos turnos dura la lucha.
+- **Lucha:** marcador, la figura de la posición, el mapa de posiciones con a dónde lleva cada
+  opción (verde si sale, rojo punteado si no), las técnicas con su chance y la tirada de 1 a 100
+  con "Qué aprender acá".
+- **Resumen:** resultado, el camino de la lucha sobre el mapa, turno a turno, sugerencias para el
+  registro y un link para compartir esa misma lucha (guarda la semilla y las técnicas elegidas).
+
+```bash
+cd web
+npm install
+npm run dev        # abre la web en http://localhost:5173
+npm run build      # arma el sitio en web/dist
+npm test           # juega luchas completas contra el sitio armado
+```
+
+## Jugar en la terminal
 
 Requiere Python 3.10 o superior, sin dependencias externas.
 
@@ -51,8 +71,20 @@ data/techniques.json   técnicas exportadas de Notion + cómo encajan en el graf
 bjjsim/positions.py    las 14 posiciones (siempre vistas desde mí)
 bjjsim/engine.py       probabilidades, tiradas, puntaje, ventajas y sugerencias
 bjjsim/cli.py          la lucha por turnos en la terminal
+bjjsim/web_api.py      el puente entre el motor y la web (todo entra y sale como JSON)
 tests/                 consistencia del grafo y luchas de prueba
+web/src/               las pantallas, en TypeScript
+web/public/img/        las figuras SVG de cada posición
+web/scripts/           copia el motor al sitio y dibuja las figuras
+web/tests/e2e.mjs      luchas completas jugadas con clicks sobre el sitio armado
 ```
+
+El motor no se duplica: en cada build, `web/scripts/copy-engine.mjs` copia `bjjsim/` y
+`data/techniques.json` al sitio. Las figuras salen de `web/scripts/draw-positions.mjs`; para
+cambiar una, se reemplaza su SVG (ver `web/src/positionArt.ts`).
+
+Los links a las páginas de Notion no están en el repo: se guardan aparte en
+`data/notion_links.json`, que queda fuera de git.
 
 Ver [ROADMAP.md](ROADMAP.md) para las próximas versiones y [CHANGELOG.md](CHANGELOG.md)
 para lo que cambió en cada una.

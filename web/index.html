@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Simulador de luchas de Brazilian Jiu-Jitsu por turnos, armado con mi propio registro de técnicas." />
+    <title>BJJ Sim</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./">BJJ <span>Sim</span></a>
+      <span class="version" id="version"></span>
+    </header>
+    <main id="app">
+      <section class="loading" id="loading">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Cargando el motor del simulador…</p>
+        <p class="muted">La primera vez tarda unos segundos: el motor de Python corre en tu navegador.</p>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
