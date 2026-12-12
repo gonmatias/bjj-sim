@@ -115,6 +115,7 @@ const plans = [
 ];
 let w = await openPage();
 check(w.document.querySelector("#version").textContent === "v0.2.0", "muestra la versión v0.2.0");
+check(w.document.querySelector(".badge")?.textContent === "versión de prueba", "dice que es una versión de prueba");
 check(w.document.querySelectorAll(".pos-map .node").length === 14, "el mapa de inicio tiene las 14 posiciones");
 for (const [rival, turns, pick] of plans) {
   const r = await playFight(w, rival, turns, pick);

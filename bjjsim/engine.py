@@ -70,7 +70,7 @@ def load_moves(path: Path = DATA_FILE) -> list[Move]:
         moves.append(Move(
             id=g["id"], name=g["name"], frm=g["from"], success=g["success"], fail=g["fail"],
             in_register=False, suggest=g.get("suggest"),
-            key="No está en tu registro todavía: la chance es genérica.",
+            key="No está en el registro todavía: la chance es genérica.",
         ))
     return moves
 

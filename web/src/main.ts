@@ -70,9 +70,9 @@ function scoreboard(s: MatchState): string {
 function renderHome(): void {
   document.title = "BJJ Sim";
   app.innerHTML = `<section class="home">
-    <h1>Una lucha de BJJ, turno a turno, con mis técnicas</h1>
+    <h1>Una lucha de BJJ, turno a turno, con un registro de técnicas</h1>
     <p class="lead">Cada turno elegís una técnica. Se tira un número del 1 al 100 y la chance de que salga
-    depende de cuánto la domino en mi registro de entrenamiento. ${info.techniques} técnicas, puntaje IBJJF y un detalle para aprender en cada turno.</p>
+    depende del nivel de dominio de cada técnica en un registro de entrenamiento. ${info.techniques} técnicas, puntaje IBJJF y un detalle para aprender en cada turno.</p>
     <h2>Elegí el rival</h2>
     <div class="rivals">${info.rival_styles
       .map(
@@ -231,7 +231,7 @@ function renderSummary(): void {
           .join("")}</tbody></table>
         ${
           state.suggestions.length
-            ? `<h2>Para mi registro de técnicas</h2><ul class="suggestions" data-testid="suggestions">${state.suggestions.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>`
+            ? `<h2>Para el registro de técnicas</h2><ul class="suggestions" data-testid="suggestions">${state.suggestions.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>`
             : ""
         }
       </div>
