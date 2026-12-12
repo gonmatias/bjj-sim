@@ -71,7 +71,7 @@ def _choose_interactive(match: Match):
 
 
 def main(argv: list[str] | None = None) -> None:
-    ap = argparse.ArgumentParser(prog="bjjsim", description="Simulador de luchas de BJJ con tus técnicas")
+    ap = argparse.ArgumentParser(prog="bjjsim", description="Simulador de luchas de BJJ, versión de prueba")
     ap.add_argument("--turnos", type=int, default=8)
     ap.add_argument("--rival", choices=list(RIVAL_STYLES), default="equilibrado")
     ap.add_argument("--seed", type=int, default=None, help="Semilla para repetir una lucha")
